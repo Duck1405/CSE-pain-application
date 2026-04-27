@@ -27,3 +27,43 @@ void ColorSelector::deselectAllColors(){
     
 }
 
+void ColorSelector::selectedColor() {
+    if (color == RED) {
+        red->label("@+5square");
+    }
+    else if (color == ORANGE) {
+        orange->label("@+5square");
+    }
+    else if (color == YELLOW) {
+        yellow->label("@+5square");
+    }
+    else if (color == GREEN) {
+        green->label("@+5square");
+    }
+    else if (color == BLUE) {
+        blue->label("@+5square");
+    }
+    else if (color == INDIGO) {
+        indigo->label("@+5square");
+    }
+    else if (color == VIOLET) {
+        violet->label("@+5square");
+    }
+    else if (color == BLACK){
+        black->label("@+5square");
+    }
+    else if(color == WHITE){
+        white->label("@+5square");
+    }
+    else if (color == CYAN) { 
+        cyan->label("@+5square");
+    }
+    else if (color == MAGENTA) { 
+        magenta->label("@+5square"); 
+    }
+    //
+    else if (color == RGB) {
+        colorButton->label("@+5square");
+    }
+    //
+}
