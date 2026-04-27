@@ -67,3 +67,47 @@ void ColorSelector::selectedColor() {
     }
     //
 }
+
+
+
+void ColorSelector::onClick(bobcat::Widget* sender) {
+    deselectAllColors();
+
+    if (sender == red) {
+        color = RED;
+    }
+    else if (sender == orange) {
+        color = ORANGE;
+    }
+    else if (sender == yellow) {
+        color = YELLOW;
+    }
+    else if (sender == green) {
+        color = GREEN;
+    }
+    else if (sender == blue) {
+        color = BLUE;
+    }
+    else if (sender == indigo) {
+        color = INDIGO;
+    }
+    else if (sender == violet) {
+        color = VIOLET;
+    }else if (sender == black){
+        color = BLACK;
+    }else if (sender == white){
+        color = WHITE;
+    }else if (sender == cyan) { 
+        color = CYAN; 
+    }    
+    else if (sender == magenta) {
+     color = MAGENTA; 
+    }  
+    else if (sender == colorButton) {
+        //put code here maybe create slider windows
+    }
+    
+    selectedColor();
+    redraw();
+}
+
