@@ -7,6 +7,7 @@
 #include <FL/Fl_Button.H> //idk the bobcat ui lib for this
 #include <FL/Fl_Slider.H> //idk the bobcat ui lib for this
 #include <FL/Fl_Box.H> //idk the bobcat ui lib for this
+#include <FL/Fl_Widget.H> //idk the bobcat ui lib for this
 
 using namespace bobcat;
 
@@ -69,7 +70,6 @@ void ColorSelector::selectedColor() {
 }
 
 
-
 void ColorSelector::onClick(bobcat::Widget* sender) {
     deselectAllColors();
 
@@ -110,7 +110,6 @@ void ColorSelector::onClick(bobcat::Widget* sender) {
     selectedColor();
     redraw();
 }
-
 
 
 Color ColorSelector::getColor() { //const??
@@ -155,3 +154,64 @@ Color ColorSelector::getColor() { //const??
     }
 }
 
+ColorSelector::ColorSelector(int x, int y, int w, int h) : Group(x, y, w, h) {
+    red = new Button(x, y, 50, 50, "");
+    orange = new Button(x + 50, y, 50, 50, "");
+    yellow = new Button(x + 100, y, 50, 50, "");
+    green = new Button(x + 150, y, 50, 50, "");
+    blue = new Button(x + 200, y, 50, 50, "");
+    indigo = new Button(x + 250, y, 50, 50, "");
+    violet = new Button(x + 300, y, 50, 50, "");
+    cyan = new Button(x + 350, y, 50, 50, "");      
+    magenta = new Button(x + 400, y, 50, 50, ""); 
+    black = new Button(x + 450, y, 50, 50, "");
+    white = new Button(x + 500, y, 50, 50, ""); 
+    colorButton = new Button(x + 550, y, 50, 50, "RGB");   
+
+    color = RGB;
+    
+    red->color(fl_rgb_color(255, 0, 0));
+    red->labelcolor(FL_WHITE);
+
+    orange->color(fl_rgb_color(255, 127, 0));
+    orange->labelcolor(FL_WHITE);
+
+    yellow->color(fl_rgb_color(255, 255, 0));
+    yellow->labelcolor(FL_WHITE);
+
+    green->color(fl_rgb_color(0, 255, 0));
+    green->labelcolor(FL_WHITE);
+
+    blue->color(fl_rgb_color(0, 0, 255));
+    blue->labelcolor(FL_WHITE);
+
+    indigo->color(fl_rgb_color(75, 0, 130));
+    indigo->labelcolor(FL_WHITE);
+
+    violet->color(fl_rgb_color(148, 0, 211));
+    violet->labelcolor(FL_WHITE);
+
+    black->color(fl_rgb_color(0, 0, 0));
+    black->labelcolor(FL_WHITE);
+
+    white->color(fl_rgb_color(255, 255, 255));
+    white->labelcolor(FL_BLACK);
+
+    cyan->color(fl_rgb_color(0, 255, 255)); 
+    cyan->labelcolor(FL_BLACK);
+
+    magenta->color(fl_rgb_color(255,0, 255)); 
+    magenta->labelcolor(FL_WHITE);
+
+    colorButton->color(fl_rgb_color(255, 255, 255));
+    colorButton->labelcolor(FL_BLACK);
+
+    selection_color();
+    
+    
+}
+
+
+// create window for rgb
+
+// also make the callback for this windows
