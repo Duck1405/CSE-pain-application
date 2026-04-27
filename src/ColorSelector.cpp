@@ -11,4 +11,19 @@
 using namespace bobcat;
 
 
+void ColorSelector::deselectAllColors(){
+    red->label("");
+    orange->label("");
+    magenta->label("");
+    cyan->label("");
+    white->label("");
+    black->label("");
+    violet->label("");
+    indigo->label("");
+    blue->label("");
+    green->label("");
+    yellow->label("");
+    colorButton->label("RGB");
+    
+}
 
