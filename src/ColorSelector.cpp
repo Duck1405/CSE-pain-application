@@ -111,3 +111,47 @@ void ColorSelector::onClick(bobcat::Widget* sender) {
     redraw();
 }
 
+
+
+Color ColorSelector::getColor() { //const??
+    if (color == RED) {
+        return Color(255 / 255.0, 0 / 255.0, 0 / 255.0);
+    }
+    else if (color == ORANGE) {
+        return Color(255 / 255.0, 127 / 255.0, 0 / 255.0);
+    }
+    else if (color == YELLOW) {
+        return Color(255 / 255.0, 255 / 255.0, 0 / 255.0);
+    }
+    else if (color == GREEN) {
+        return Color(0 / 255.0, 255 / 255.0, 0 / 255.0);
+    }
+    else if (color == BLUE) {
+        return Color(0 / 255.0, 0 / 255.0, 255 / 255.0);
+    }
+    else if (color == INDIGO) {
+        return Color(75 / 255.0, 0 / 255.0, 130 / 255.0);
+    }
+    else if (color == VIOLET) {
+        return Color(148 / 255.0, 0 / 255.0, 211 / 255.0);
+    }
+    else if (color == BLACK) {
+        return Color(0 / 255.0, 0 / 255.0, 0 / 255.0);
+    }
+    else if (color == WHITE) {
+        return Color(255 / 255.0, 255 / 255.0, 255 / 255.0);
+    }
+    else if (color == CYAN) {
+        return Color(  0/255.0 , 255/255.0 , 255/255.0 );   
+    }
+    else if (color == MAGENTA) {
+        return Color(255/255.0 ,   0/255.0 , 255/255.0 ); 
+    }
+    else if (color == RGB) {
+        return Color(R / 255.0, G / 255.0, B / 255.0);
+    }
+    else {
+        return Color();
+    }
+}
+
